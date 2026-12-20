@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Feedback · Clasow</title>
+<meta name="description" content="Tell us what is wrong, missing or good in Clasow Android or Clasow Print.">
+<meta name="theme-color" content="#f9f9ff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Clasow">
+<meta property="og:title" content="Feedback · Clasow">
+<meta property="og:description" content="Tell us what is wrong, missing or good in Clasow Android or Clasow Print.">
+<meta property="og:url" content="https://clasow.com/feedback/">
+<meta property="og:image" content="https://clasow.com/assets/icon-192.png">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://clasow.com/feedback/">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="preload" href="../assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="../"><img src="../assets/icon-96.png" width="32" height="32" alt="">Clasow</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open the menu"><svg class="i m" aria-hidden="true"><use href="../assets/icons.svg#menu"/></svg><svg class="i x" aria-hidden="true"><use href="../assets/icons.svg#close"/></svg></button>
+    <nav class="nav" id="menu" aria-label="Site">
+      <a href="../">Home</a>
+      <div class="group">
+        <span class="label">Products</span>
+        <button class="products" id="products" type="button" aria-expanded="false" aria-controls="sub">Products<svg class="i" aria-hidden="true"><use href="../assets/icons.svg#expand_more"/></svg></button>
+        <div class="sub" id="sub">
+          <a href="../android/"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#calendar_month"/></svg><span>Clasow Android<small>Timetable and attendance</small></span></a>
+          <a href="../print/"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#print"/></svg><span>Clasow Print<small>Print from your phone at a shop</small></span></a>
+        </div>
+      </div>
+      <span class="label">Clasow</span>
+      <a href="../stories/">Stories</a>
+      <a href="../about/">About</a>
+      <a href="../feedback/" aria-current="page">Feedback</a>
+      <a href="../contact/">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="band"><div class="in form" id="ask">
+  <div class="head"><h1 tabindex="-1">Feedback</h1><p>Tell us what is wrong, missing or good.</p></div>
+  <noscript><p class="notice">This form needs JavaScript. Write to <a href="mailto:contact@clasow.com">contact@clasow.com</a> instead.</p></noscript>
+  <div class="notice" id="notice" role="alert" tabindex="-1" hidden><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#cloud_off"/></svg><div><b></b><p></p></div></div>
+  <form id="form" novalidate>
+    <fieldset id="f-product"><legend>What is it about?</legend><div class="opts"><label><input type="radio" name="product" value="android"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>Clasow Android</label><label><input type="radio" name="product" value="print"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>Clasow Print</label></div><p class="err" role="alert"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#error"/></svg>Pick one</p></fieldset>
+    <fieldset id="f-kind"><legend>What kind?</legend><div class="opts"><label><input type="radio" name="kind" value="problem"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>Problem</label><label><input type="radio" name="kind" value="idea"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>Idea</label><label><input type="radio" name="kind" value="like"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>I like it</label></div><p class="err" role="alert"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#error"/></svg>Pick one</p></fieldset>
+    <div class="field" id="f-message"><label for="message">Your message</label><textarea id="message" name="message" maxlength="2000" rows="4" placeholder="Write it in your own words"></textarea><p class="err" role="alert"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#error"/></svg>Write your message first</p></div>
+    <div class="field"><label for="contact">Email or phone, only if you want a reply</label><input id="contact" name="contact" type="text" maxlength="120" placeholder="Optional" autocomplete="email"></div>
+    <div class="trap" aria-hidden="true"><label>Leave this empty<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+    <button class="btn big" id="send" type="submit"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#send"/></svg><span>Send feedback</span></button>
+  </form>
+  <p class="illo">We keep what you write here. See the <a href="../privacy/#feedback">Privacy Policy</a>.</p>
+</div>
+<div class="in form done" id="done" hidden>
+  <span class="tile"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg></span>
+  <div class="head"><h1 tabindex="-1">Sent. Thank you.</h1><p>If you left an email or phone number, we can reply to you.</p></div>
+  <button class="btn big second" id="again" type="button"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#edit"/></svg>Send another</button>
+  <a class="btn quiet" href="../">Back to Home</a>
+</div></div>
+</main>
+
+<footer class="foot">
+  <div>
+    <div class="id">
+      <a class="brand" href="../"><img src="../assets/icon-96.png" width="24" height="24" alt="">Clasow</a>
+      <p>Independent · not run by any college</p>
+    </div>
+    <nav aria-label="More">
+      <a href="https://www.instagram.com/clasow_org/" target="_blank" rel="noopener">Instagram</a>
+      <a href="../privacy/">Privacy Policy</a>
+      <a href="../delete-account/">Delete your account</a>
+    </nav>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+<script src="../assets/feedback.js"></script>
+</body>
+</html>
